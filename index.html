@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Window Events Quest</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600&family=IM+Fell+English:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loading-overlay">
+    <div class="loading-rune">⚔</div>
+    <div class="loading-text">Loading your quest…</div>
+    <div class="loading-bar-wrap">
+      <div class="loading-bar-fill"></div>
+    </div>
+  </div>
+
+  <div id="progress-bar"></div>
+
+  <div id="hud">
+    <div class="hud-row">
+      <span>WIDTH</span><span id="hud-w">—</span>
+    </div>
+    <div class="hud-row">
+      <span>HEIGHT</span><span id="hud-h">—</span>
+    </div>
+    <div id="device-badge">—</div>
+  </div>
+
+  <div id="boss-banner">⚠ Boss Approaching! ⚠</div>
+
+  <div class="unlock-flash" id="unlock-flash"></div>
+
+  <section id="hero">
+    <div class="corner-decor tl"></div>
+    <div class="corner-decor tr"></div>
+    <div class="corner-decor bl"></div>
+    <div class="corner-decor br"></div>
+    <div class="hero-bg-text">QUEST</div>
+    <p class="hero-eyebrow">Window Events · A Browser Quest</p>
+    <h1 class="hero-title">Start Quest</h1>
+    <p class="hero-subtitle">Brave the scroll, survive the resize, and face the final boss of the DOM.</p>
+    <a href="#level-1" class="hero-cta">Begin Journey</a>
+    <div class="scroll-hint">↓ Scroll to unlock ↓</div>
+  </section>
+
+  <hr class="sep">
+
+  <section id="level-1" class="level-section section-locked" data-level="1">
+    <p class="level-number">Level I</p>
+    <h2 class="level-title">The Enchanted Forest</h2>
+    <p class="level-body">
+      Deep within the Enchanted Forest, ancient trees whisper the secrets of the DOM.
+      The load event has awakened you from slumber — your journey begins here, brave traveler.
+    </p>
+    <div class="level-grid">
+      <div class="level-card">
+        <h3>⚡ window.load</h3>
+        <p>Fires when the entire page — images, scripts, styles — has fully loaded.</p>
+      </div>
+      <div class="level-card">
+        <h3>📜 The Scroll Pact</h3>
+        <p>A sacred throttle binds the scroll event, preventing the realm from lagging.</p>
+      </div>
+      <div class="level-card">
+        <h3>🔲 Resize Runes</h3>
+        <p>Debounced resize spells track your viewport. Desktop, Tablet, or Mobile — know thy device.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✦ ✦</div>
+
+  <section id="level-2" class="level-section section-locked" data-level="2">
+    <p class="level-number">Level II</p>
+    <h2 class="level-title">The Cursed Swamp</h2>
+    <p class="level-body">
+      Murky waters obscure the path. Only those who persist in their scrolling
+      shall see beyond the fog. The HUD is your compass — trust its readings.
+    </p>
+    <div class="level-grid">
+      <div class="level-card">
+        <h3>🌿 Throttle</h3>
+        <p>Limits scroll callbacks to fire at most once per 16ms — smooth as silk.</p>
+      </div>
+      <div class="level-card">
+        <h3>💧 Debounce</h3>
+        <p>Waits until resize storms have settled before recalculating layout.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✦ ✦</div>
+
+  <section id="level-3" class="level-section section-locked" data-level="3">
+    <p class="level-number">Level III</p>
+    <h2 class="level-title">The Mountain Pass</h2>
+    <p class="level-body">
+      Wind howls through the peaks. Resize your viewport and watch the layout shift —
+      one column, two, three — adaptive as the mountain's terrain.
+      Try resizing the browser window to see the grid transform.
+    </p>
+    <div class="level-grid">
+      <div class="level-card">
+        <h3>📱 Mobile</h3>
+        <p>&lt; 600px — Single column. Swift. Nimble. Built for the handheld adventurer.</p>
+      </div>
+      <div class="level-card">
+        <h3>💻 Tablet</h3>
+        <p>600–899px — Two columns emerge. Balance between power and portability.</p>
+      </div>
+      <div class="level-card">
+        <h3>🖥 Desktop</h3>
+        <p>≥ 900px — Three columns unleashed. Full power of the realm at your command.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✦ ✦</div>
+
+  <section id="level-4" class="level-section section-locked" data-level="4">
+    <p class="level-number">Level IV</p>
+    <h2 class="level-title">The Dark Citadel</h2>
+    <p class="level-body">
+      Shadow walls surround you. The 70% scroll threshold has been breached —
+      you can feel the ground trembling. Something stirs beyond the gates.
+      The progress bar above marks your fate.
+    </p>
+    <div class="level-grid">
+      <div class="level-card">
+        <h3>📊 Progress Formula</h3>
+        <p>scrollY ÷ (scrollHeight − clientHeight) × 100 = your scroll percentage.</p>
+      </div>
+      <div class="level-card">
+        <h3>⚠️ 70% Trigger</h3>
+        <p>When scroll reaches 70%, the Boss Banner rises from below. Prepare thyself.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="rune-divider">✦ ✦ ✦</div>
+
+  <section id="boss" class="level-section section-locked" data-level="5">
+    <div class="corner-decor tl"></div>
+    <div class="corner-decor tr"></div>
+    <div class="boss-skull">💀</div>
+    <h2 class="boss-title">The Final Boss</h2>
+    <p class="boss-subtitle">"You dared to scroll this far…"</p>
+
+    <div class="boss-hp">
+      <div class="boss-hp-label">
+        <span>DOM_OVERLORD HP</span>
+        <span id="hp-label">100%</span>
+      </div>
+      <div class="boss-hp-bar">
+        <div class="boss-hp-fill" id="boss-hp-fill"></div>
+      </div>
+    </div>
+
+    <p class="victory-text">⚔ Quest Complete ⚔</p>
+    <p style="margin-top:1rem; font-family:'IM Fell English',serif; font-style:italic; color:var(--text-dim); font-size:1.1rem;">
+      You have mastered the Window Events. The realm is saved.
+    </p>
+    <div class="corner-decor bl"></div>
+    <div class="corner-decor br"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
